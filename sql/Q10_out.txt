@@ -1,0 +1,4 @@
+Name	Name	TotalOccurances
+Paracetamol	Ibuprofen	190
+Amoxicillin	Omeprazole	162
+Atorvastatin	Metformin	157
